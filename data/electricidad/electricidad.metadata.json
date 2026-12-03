@@ -1,0 +1,57 @@
+{
+  "chart": {
+    "title": "Access to electricity in urban vs. rural areas",
+    "subtitle": "The definition used in international statistics adopts a very low cutoff for what it means to ‘have access to electricity’. It is defined as having an electricity source that can provide very basic lighting, and charge a phone or power a radio for 4 hours per day.",
+    "citation": "SDG 7.1.1 Electrification Dataset, World Bank, via World Bank (2026)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/access-to-electricity-urban-vs-rural?v=1&csvType=full&useColumnShortNames=false",
+    "selection": []
+  },
+  "columns": {
+    "Access to electricity, urban (% of urban population)": {
+      "titleShort": "Access to electricity, urban (% of urban population)",
+      "titleLong": "Access to electricity, urban (% of urban population)",
+      "shortUnit": "%",
+      "unit": "% of urban population",
+      "timespan": "1990-2024",
+      "type": "Numeric",
+      "owidVariableId": 1293778,
+      "shortName": "eg_elc_accs_ur_zs",
+      "lastUpdated": "2026-07-27",
+      "nextUpdate": "2027-01-23",
+      "citationShort": "SDG 7.1.1 Electrification Dataset, World Bank, via World Bank (2026) – processed by Our World in Data",
+      "citationLong": "SDG 7.1.1 Electrification Dataset, World Bank, via World Bank (2026) – processed by Our World in Data. “Access to electricity, urban (% of urban population)” [dataset]. SDG 7.1.1 Electrification Dataset, World Bank, via World Bank, “World Development Indicators 129” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1293778.metadata.json"
+    },
+    "Access to electricity, rural (% of rural population)": {
+      "titleShort": "Access to electricity, rural (% of rural population)",
+      "titleLong": "Access to electricity, rural (% of rural population)",
+      "shortUnit": "%",
+      "unit": "% of rural population",
+      "timespan": "1990-2024",
+      "type": "Numeric",
+      "owidVariableId": 1293776,
+      "shortName": "eg_elc_accs_ru_zs",
+      "lastUpdated": "2026-07-27",
+      "nextUpdate": "2027-01-23",
+      "citationShort": "SDG 7.1.1 Electrification Dataset, World Bank, via World Bank (2026) – processed by Our World in Data",
+      "citationLong": "SDG 7.1.1 Electrification Dataset, World Bank, via World Bank (2026) – processed by Our World in Data. “Access to electricity, rural (% of rural population)” [dataset]. SDG 7.1.1 Electrification Dataset, World Bank, via World Bank, “World Development Indicators 129” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1293776.metadata.json"
+    },
+    "World region according to OWID": {
+      "titleShort": "World region according to OWID",
+      "titleLong": "World region according to OWID",
+      "descriptionShort": "Regions defined by Our World in Data, which are used in OWID charts and maps.",
+      "unit": "",
+      "timespan": "2023-2023",
+      "type": "Continent",
+      "owidVariableId": 900801,
+      "shortName": "owid_region",
+      "lastUpdated": "2023-01-01",
+      "citationShort": "Our World in Data",
+      "citationLong": "Our World in Data. “World region according to OWID” [dataset]. Our World in Data, “Regions” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/900801.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-02",
+  "activeFilters": {}
+}

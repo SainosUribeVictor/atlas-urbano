@@ -1,0 +1,56 @@
+{
+  "chart": {
+    "title": "Annual growth rate of population share in cities with at least 300,000 inhabitants",
+    "subtitle": "The average annual rate of change of the share of the population living in cities with at least 300,000 people.  City boundaries are defined using a consistent global approach based on satellite imagery and population data.",
+    "note": "Because city boundaries follow a standardized global approach rather than national definitions, estimates may differ from official country figures.",
+    "citation": "European Commission, Joint Research Centre (JRC) (2025)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/annual-rate-of-change-in-urban-populations?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "United Kingdom",
+      "Ireland",
+      "Norway",
+      "United States",
+      "Brazil"
+    ]
+  },
+  "columns": {
+    "Annual growth rate of the share of population in cities with 300,000 or more people": {
+      "titleShort": "Annual growth rate of the share of population in cities with 300,000 or more people",
+      "titleLong": "Annual growth rate of the share of population in cities with 300,000 or more people",
+      "descriptionShort": "Average annual growth in the share of population living in cities with at least 300,000 people, calculated over five-year periods. For example, 2020 reflects average growth between 2015–2020. City boundaries are defined using a consistent global approach based on satellite imagery and population data.",
+      "descriptionKey": "- Estimated annual growth rate of the share of the population living in cities with 300,000 or more people, based on satellite imagery and census data.\n- Cities are defined as areas with at least 1,500 people per km² and a total population of at least 50,000, identified using the [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) framework based on satellite imagery and census data.\n- City boundaries are fixed at their 2025 extent across all years, so historical values reflect conditions within today's boundaries. This can make fast-growing cities appear less dense in earlier periods.\n- Cities are also split at country borders, so a city that straddles two countries will appear as two separate entries.\n- City boundaries are model-derived and may not match official administrative limits. Data quality varies by region and tends to be lower where census data is sparse or outdated.\n- The underlying population figures have been rescaled to match UN World Population Prospects 2022 national totals, so country-level numbers are consistent with UN estimates.\n- City size categories are based on each city's 2020 population and held fixed across all years.",
+      "descriptionProcessing": "The annualized exponential growth rate was calculated as: 100 × ln(P_t / P_prev) / (year_t - year_prev), where P_t is the population at time t and P_prev is the population at the previous observation. For five-year intervals, year_t - year_prev = 5. This assumes constant exponential growth between observations.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "1955-2020",
+      "type": "Numeric",
+      "owidVariableId": 1195789,
+      "shortName": "popshare_citysize_above_300k_growth_estimates",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data. “Annual growth rate of the share of population in cities with 300,000 or more people” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1195789.metadata.json"
+    },
+    "Annual growth rate of the share of population in cities with 300,000 or more people (projected)": {
+      "titleShort": "Projected annual growth rate of the share of population in cities with 300,000 or more people",
+      "titleLong": "Projected annual growth rate of the share of population in cities with 300,000 or more people",
+      "descriptionShort": "Expected average annual growth in the share of population living in cities with at least 300,000 people, calculated over five-year periods. City boundaries are defined using a consistent global approach based on satellite imagery and population data.",
+      "descriptionKey": "- Projected annual growth rate of the share of the population living in cities with 300,000 or more people, based on the GHSL modeling framework anchored to UN World Population Prospects 2022.\n- Cities are defined as areas with at least 1,500 people per km² and a total population of at least 50,000, identified using the [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) framework based on satellite imagery and census data.\n- City boundaries are fixed at their 2025 extent across all years, so historical values reflect conditions within today's boundaries. This can make fast-growing cities appear less dense in earlier periods.\n- Cities are also split at country borders, so a city that straddles two countries will appear as two separate entries.\n- City boundaries are model-derived and may not match official administrative limits. Data quality varies by region and tends to be lower where census data is sparse or outdated.\n- The underlying population figures have been rescaled to match UN World Population Prospects 2022 national totals, so country-level numbers are consistent with UN estimates.\n- City size categories are based on each city's 2020 population and held fixed across all years.",
+      "descriptionProcessing": "The annualized exponential growth rate was calculated as: 100 × ln(P_t / P_prev) / (year_t - year_prev), where P_t is the population at time t and P_prev is the population at the previous observation. For five-year intervals, year_t - year_prev = 5. This assumes constant exponential growth between observations.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "1955-2100",
+      "type": "Numeric",
+      "owidVariableId": 1195790,
+      "shortName": "popshare_citysize_above_300k_growth_projections",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data. “Projected annual growth rate of the share of population in cities with 300,000 or more people” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1195790.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-02",
+  "activeFilters": {}
+}

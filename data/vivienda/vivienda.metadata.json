@@ -1,0 +1,37 @@
+{
+  "chart": {
+    "title": "Share of urban population living in inadequate housing",
+    "subtitle": "For housing to be adequate it must fulfill all the following criteria: legal security of tenure, availability of facilities and infrastructure (e.g. sanitation, clean water and energy for heating and cooking), affordability, habitability, accessibility, suitable location and cultural adequacy.",
+    "citation": "United Nations Human Settlements Programme",
+    "originalChartUrl": "https://ourworldindata.org/grapher/share-of-urban-population-living-in-inadequate-housing?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "Romania",
+      "Italy",
+      "Austria",
+      "Netherlands",
+      "Germany",
+      "Turkey",
+      "Greece"
+    ]
+  },
+  "columns": {
+    "11.1.1 - Proportion of urban population living in inadequate housing (%) - EN_LND_INDQTHSNG - All areas or breakdown by cities not available - All areas": {
+      "titleShort": "Proportion of urban population living in inadequate housing (%) - All areas or breakdown by cities not available - All areas",
+      "titleLong": "Proportion of urban population living in inadequate housing (%) - All areas or breakdown by cities not available - All areas",
+      "descriptionShort": "Proportion of urban population living in inadequate housing (%).",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "2003-2025",
+      "type": "Numeric",
+      "owidVariableId": 1297699,
+      "shortName": "_11_1_1__en_lnd_indqthsng__all_areas_or_breakdown_by_cities_not_available__all_areas",
+      "lastUpdated": "2026-07-31",
+      "nextUpdate": "2027-07-31",
+      "citationShort": "United Nations Human Settlements Programme – processed by Our World in Data",
+      "citationLong": "United Nations Human Settlements Programme – processed by Our World in Data. “Proportion of urban population living in inadequate housing (%) - All areas or breakdown by cities not available - All areas – UN-Habitat” [dataset]. United Nations Human Settlements Programme, “Data from multiple sources” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1297699.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-02",
+  "activeFilters": {}
+}

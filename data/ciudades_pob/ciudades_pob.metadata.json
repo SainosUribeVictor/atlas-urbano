@@ -1,0 +1,1261 @@
+{
+  "chart": {
+    "title": "Number of people living in the world's largest cities",
+    "subtitle": "Estimated number of people living in cities ranked among the top 100 most populous in 2020. City boundaries are defined using a consistent global approach based on satellite imagery and population data.",
+    "note": "Because city boundaries follow a standardized global approach rather than national definitions, estimates may differ from official country figures.",
+    "citation": "European Commission, Joint Research Centre (JRC) (2025)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "Dhaka",
+      "Jakarta",
+      "Karachi",
+      "Cairo",
+      "New Delhi",
+      "Lahore",
+      "Shanghai",
+      "Tokyo",
+      "New York City"
+    ]
+  },
+  "columns": {
+    "Population of the top 100 most populous cities": {
+      "titleShort": "Population of the top 100 most populous cities",
+      "titleLong": "Population of the top 100 most populous cities",
+      "descriptionShort": "Total number of people living in cities ranked among the top 100 most populous in 2020. City boundaries are defined using a consistent global approach based on satellite imagery and population data.",
+      "descriptionKey": "- Estimated total population living in each of the world's 100 most populous cities (as ranked in 2020), based on satellite imagery and census data.\n- Cities are defined as areas with at least 1,500 people per km² and a total population of at least 50,000, identified using the [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) framework based on satellite imagery and census data.\n- City boundaries are fixed at their 2025 extent across all years, so historical values reflect conditions within today's boundaries. This can make fast-growing cities appear less dense in earlier periods.\n- Cities are also split at country borders, so a city that straddles two countries will appear as two separate entries.\n- City boundaries are model-derived and may not match official administrative limits. Data quality varies by region and tends to be lower where census data is sparse or outdated.\n- The underlying population figures have been rescaled to match UN World Population Prospects 2022 national totals, so country-level numbers are consistent with UN estimates.\n- For 1950–1975, estimates use UN national statistics. From 1975 onwards, population is mapped to 1 km² grid cells using the [Global Human Settlement Layer (GHSL)](https://human-settlement.emergency.copernicus.eu/).\n- The ranking of the top 100 cities is fixed based on their population in 2020. Historical values show the population of those same cities across time.\n- Historical figures that the producer rates as low plausibility are not shown, and appear as gaps.",
+      "descriptionProcessing": "The producer rates how plausible each city's population figure is, on a four-point scale from low to very high. We do not show the historical figures it rates as \"low\", leaving those years blank rather than estimating them. Projected values are kept as published, because for future years a low rating usually reflects ordinary forecast uncertainty.",
+      "unit": "people",
+      "timespan": "1950-2020",
+      "type": "Numeric",
+      "owidVariableId": 1130257,
+      "shortName": "urban_pop_top_100_estimates",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "annotations": [
+        {
+          "text": "Côte d'Ivoire",
+          "entities": [
+            "Abidjan"
+          ]
+        },
+        {
+          "text": "Ghana",
+          "entities": [
+            "Accra"
+          ]
+        },
+        {
+          "text": "Ethiopia",
+          "entities": [
+            "Addis Ababa"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Ahmedabad"
+          ]
+        },
+        {
+          "text": "Egypt",
+          "entities": [
+            "Alexandria"
+          ]
+        },
+        {
+          "text": "Jordan",
+          "entities": [
+            "Amman"
+          ]
+        },
+        {
+          "text": "Iraq",
+          "entities": [
+            "Baghdad"
+          ]
+        },
+        {
+          "text": "Indonesia",
+          "entities": [
+            "Bandung"
+          ]
+        },
+        {
+          "text": "Thailand",
+          "entities": [
+            "Bangkok"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Beijing"
+          ]
+        },
+        {
+          "text": "Brazil",
+          "entities": [
+            "Belo Horizonte"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Bengaluru"
+          ]
+        },
+        {
+          "text": "Colombia",
+          "entities": [
+            "Bogota"
+          ]
+        },
+        {
+          "text": "Argentina",
+          "entities": [
+            "Buenos Aires"
+          ]
+        },
+        {
+          "text": "Egypt",
+          "entities": [
+            "Cairo"
+          ]
+        },
+        {
+          "text": "South Africa",
+          "entities": [
+            "Cape Town"
+          ]
+        },
+        {
+          "text": "Morocco",
+          "entities": [
+            "Casablanca"
+          ]
+        },
+        {
+          "text": "Bangladesh",
+          "entities": [
+            "Chattogram"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Chennai"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Chengdu"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Chaozhou"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Chongqing"
+          ]
+        },
+        {
+          "text": "Sri Lanka",
+          "entities": [
+            "Colombo"
+          ]
+        },
+        {
+          "text": "Tanzania",
+          "entities": [
+            "Dar es Salaam"
+          ]
+        },
+        {
+          "text": "Bangladesh",
+          "entities": [
+            "Dhaka"
+          ]
+        },
+        {
+          "text": "United Arab Emirates",
+          "entities": [
+            "Dubai"
+          ]
+        },
+        {
+          "text": "Pakistan",
+          "entities": [
+            "Faisalabad"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Guangzhou"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Hajipur"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Hangzhou"
+          ]
+        },
+        {
+          "text": "Vietnam",
+          "entities": [
+            "Hanoi"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Harbin"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Hefei"
+          ]
+        },
+        {
+          "text": "Vietnam",
+          "entities": [
+            "Ho Chi Minh City"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Hong Kong"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Hyderabad"
+          ]
+        },
+        {
+          "text": "Pakistan",
+          "entities": [
+            "Islamabad"
+          ]
+        },
+        {
+          "text": "Turkey",
+          "entities": [
+            "Istanbul"
+          ]
+        },
+        {
+          "text": "Indonesia",
+          "entities": [
+            "Jakarta"
+          ]
+        },
+        {
+          "text": "South Africa",
+          "entities": [
+            "Johannesburg"
+          ]
+        },
+        {
+          "text": "Afghanistan",
+          "entities": [
+            "Kabul"
+          ]
+        },
+        {
+          "text": "Uganda",
+          "entities": [
+            "Kampala"
+          ]
+        },
+        {
+          "text": "Nigeria",
+          "entities": [
+            "Kano"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Kanpur"
+          ]
+        },
+        {
+          "text": "Pakistan",
+          "entities": [
+            "Karachi"
+          ]
+        },
+        {
+          "text": "Sudan",
+          "entities": [
+            "Khartoum"
+          ]
+        },
+        {
+          "text": "Democratic Republic of Congo",
+          "entities": [
+            "Kinshasa"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Kochi"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Kolkata"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Kozhikode"
+          ]
+        },
+        {
+          "text": "Malaysia",
+          "entities": [
+            "Kuala Lumpur"
+          ]
+        },
+        {
+          "text": "Nigeria",
+          "entities": [
+            "Lagos"
+          ]
+        },
+        {
+          "text": "Pakistan",
+          "entities": [
+            "Lahore"
+          ]
+        },
+        {
+          "text": "Peru",
+          "entities": [
+            "Lima"
+          ]
+        },
+        {
+          "text": "United Kingdom",
+          "entities": [
+            "London"
+          ]
+        },
+        {
+          "text": "United States",
+          "entities": [
+            "Los Angeles"
+          ]
+        },
+        {
+          "text": "Angola",
+          "entities": [
+            "Luanda"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Lucknow"
+          ]
+        },
+        {
+          "text": "Spain",
+          "entities": [
+            "Madrid"
+          ]
+        },
+        {
+          "text": "Philippines",
+          "entities": [
+            "Manila"
+          ]
+        },
+        {
+          "text": "Iran",
+          "entities": [
+            "Mashhad"
+          ]
+        },
+        {
+          "text": "Indonesia",
+          "entities": [
+            "Medan"
+          ]
+        },
+        {
+          "text": "Mexico",
+          "entities": [
+            "Mexico City"
+          ]
+        },
+        {
+          "text": "Russia",
+          "entities": [
+            "Moscow"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Mumbai"
+          ]
+        },
+        {
+          "text": "Japan",
+          "entities": [
+            "Nagoya"
+          ]
+        },
+        {
+          "text": "Kenya",
+          "entities": [
+            "Nairobi"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Nanjing"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "New Delhi"
+          ]
+        },
+        {
+          "text": "United States",
+          "entities": [
+            "New York City"
+          ]
+        },
+        {
+          "text": "Nigeria",
+          "entities": [
+            "Onitsha"
+          ]
+        },
+        {
+          "text": "Japan",
+          "entities": [
+            "Osaka"
+          ]
+        },
+        {
+          "text": "France",
+          "entities": [
+            "Paris"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Pune"
+          ]
+        },
+        {
+          "text": "Saudi Arabia",
+          "entities": [
+            "Riyadh"
+          ]
+        },
+        {
+          "text": "Brazil",
+          "entities": [
+            "Rio de Janeiro"
+          ]
+        },
+        {
+          "text": "Russia",
+          "entities": [
+            "Saint Petersburg"
+          ]
+        },
+        {
+          "text": "Chile",
+          "entities": [
+            "Santiago"
+          ]
+        },
+        {
+          "text": "Dominican Republic",
+          "entities": [
+            "Santo Domingo"
+          ]
+        },
+        {
+          "text": "Brazil",
+          "entities": [
+            "Sao Paulo"
+          ]
+        },
+        {
+          "text": "South Korea",
+          "entities": [
+            "Seoul"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Shanghai"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Shenyang"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Shenzhen"
+          ]
+        },
+        {
+          "text": "Singapore",
+          "entities": [
+            "Singapore"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Surat"
+          ]
+        },
+        {
+          "text": "Indonesia",
+          "entities": [
+            "Surabaya"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Suzhou"
+          ]
+        },
+        {
+          "text": "Australia",
+          "entities": [
+            "Sydney"
+          ]
+        },
+        {
+          "text": "Taiwan",
+          "entities": [
+            "Taipei"
+          ]
+        },
+        {
+          "text": "Iran",
+          "entities": [
+            "Tehran"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Tianjin"
+          ]
+        },
+        {
+          "text": "Japan",
+          "entities": [
+            "Tokyo"
+          ]
+        },
+        {
+          "text": "Canada",
+          "entities": [
+            "Toronto"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Wenzhou"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Wuhan"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Xi'an"
+          ]
+        },
+        {
+          "text": "Myanmar",
+          "entities": [
+            "Yangon"
+          ]
+        },
+        {
+          "text": "Cameroon",
+          "entities": [
+            "Yaounde"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Zhengzhou"
+          ]
+        }
+      ],
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data. “Population of the top 100 most populous cities” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1130257.metadata.json"
+    },
+    "Population of the top 100 most populous cities (projected)": {
+      "titleShort": "Projected population of the top 100 most populous cities",
+      "titleLong": "Projected population of the top 100 most populous cities",
+      "descriptionShort": "Projected total number of people living in cities ranked among the top 100 most populous in 2020. City boundaries are defined using a consistent global approach based on satellite imagery and population data.",
+      "descriptionKey": "- Projected total population living in each of the world's 100 most populous cities (as ranked in 2020), based on the GHSL modeling framework anchored to UN World Population Prospects 2022.\n- Cities are defined as areas with at least 1,500 people per km² and a total population of at least 50,000, identified using the [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) framework based on satellite imagery and census data.\n- City boundaries are fixed at their 2025 extent across all years, so historical values reflect conditions within today's boundaries. This can make fast-growing cities appear less dense in earlier periods.\n- Cities are also split at country borders, so a city that straddles two countries will appear as two separate entries.\n- City boundaries are model-derived and may not match official administrative limits. Data quality varies by region and tends to be lower where census data is sparse or outdated.\n- The underlying population figures have been rescaled to match UN World Population Prospects 2022 national totals, so country-level numbers are consistent with UN estimates.\n- Projections use the [CRISP spatial model](https://www.researchgate.net/publication/384062691_Calibration_of_the_CRISP_model_A_global_assessment_of_local_built-up_area_presence) at 1 km² resolution, following the UN World Population Prospects 2024 medium scenario.\n- The ranking of the top 100 cities is fixed based on their population in 2020. Projected values show the population of those same cities in future years.",
+      "unit": "people",
+      "timespan": "2020-2100",
+      "type": "Integer",
+      "owidVariableId": 1130260,
+      "shortName": "urban_pop_top_100_projections",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "annotations": [
+        {
+          "text": "Côte d'Ivoire",
+          "entities": [
+            "Abidjan"
+          ]
+        },
+        {
+          "text": "Ghana",
+          "entities": [
+            "Accra"
+          ]
+        },
+        {
+          "text": "Ethiopia",
+          "entities": [
+            "Addis Ababa"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Ahmedabad"
+          ]
+        },
+        {
+          "text": "Egypt",
+          "entities": [
+            "Alexandria"
+          ]
+        },
+        {
+          "text": "Jordan",
+          "entities": [
+            "Amman"
+          ]
+        },
+        {
+          "text": "Iraq",
+          "entities": [
+            "Baghdad"
+          ]
+        },
+        {
+          "text": "Indonesia",
+          "entities": [
+            "Bandung"
+          ]
+        },
+        {
+          "text": "Thailand",
+          "entities": [
+            "Bangkok"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Beijing"
+          ]
+        },
+        {
+          "text": "Brazil",
+          "entities": [
+            "Belo Horizonte"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Bengaluru"
+          ]
+        },
+        {
+          "text": "Colombia",
+          "entities": [
+            "Bogota"
+          ]
+        },
+        {
+          "text": "Argentina",
+          "entities": [
+            "Buenos Aires"
+          ]
+        },
+        {
+          "text": "Egypt",
+          "entities": [
+            "Cairo"
+          ]
+        },
+        {
+          "text": "South Africa",
+          "entities": [
+            "Cape Town"
+          ]
+        },
+        {
+          "text": "Morocco",
+          "entities": [
+            "Casablanca"
+          ]
+        },
+        {
+          "text": "Bangladesh",
+          "entities": [
+            "Chattogram"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Chennai"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Chengdu"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Chaozhou"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Chongqing"
+          ]
+        },
+        {
+          "text": "Sri Lanka",
+          "entities": [
+            "Colombo"
+          ]
+        },
+        {
+          "text": "Tanzania",
+          "entities": [
+            "Dar es Salaam"
+          ]
+        },
+        {
+          "text": "Bangladesh",
+          "entities": [
+            "Dhaka"
+          ]
+        },
+        {
+          "text": "United Arab Emirates",
+          "entities": [
+            "Dubai"
+          ]
+        },
+        {
+          "text": "Pakistan",
+          "entities": [
+            "Faisalabad"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Guangzhou"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Hajipur"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Hangzhou"
+          ]
+        },
+        {
+          "text": "Vietnam",
+          "entities": [
+            "Hanoi"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Harbin"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Hefei"
+          ]
+        },
+        {
+          "text": "Vietnam",
+          "entities": [
+            "Ho Chi Minh City"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Hong Kong"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Hyderabad"
+          ]
+        },
+        {
+          "text": "Pakistan",
+          "entities": [
+            "Islamabad"
+          ]
+        },
+        {
+          "text": "Turkey",
+          "entities": [
+            "Istanbul"
+          ]
+        },
+        {
+          "text": "Indonesia",
+          "entities": [
+            "Jakarta"
+          ]
+        },
+        {
+          "text": "South Africa",
+          "entities": [
+            "Johannesburg"
+          ]
+        },
+        {
+          "text": "Afghanistan",
+          "entities": [
+            "Kabul"
+          ]
+        },
+        {
+          "text": "Uganda",
+          "entities": [
+            "Kampala"
+          ]
+        },
+        {
+          "text": "Nigeria",
+          "entities": [
+            "Kano"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Kanpur"
+          ]
+        },
+        {
+          "text": "Pakistan",
+          "entities": [
+            "Karachi"
+          ]
+        },
+        {
+          "text": "Sudan",
+          "entities": [
+            "Khartoum"
+          ]
+        },
+        {
+          "text": "Democratic Republic of Congo",
+          "entities": [
+            "Kinshasa"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Kochi"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Kolkata"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Kozhikode"
+          ]
+        },
+        {
+          "text": "Malaysia",
+          "entities": [
+            "Kuala Lumpur"
+          ]
+        },
+        {
+          "text": "Nigeria",
+          "entities": [
+            "Lagos"
+          ]
+        },
+        {
+          "text": "Pakistan",
+          "entities": [
+            "Lahore"
+          ]
+        },
+        {
+          "text": "Peru",
+          "entities": [
+            "Lima"
+          ]
+        },
+        {
+          "text": "United Kingdom",
+          "entities": [
+            "London"
+          ]
+        },
+        {
+          "text": "United States",
+          "entities": [
+            "Los Angeles"
+          ]
+        },
+        {
+          "text": "Angola",
+          "entities": [
+            "Luanda"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Lucknow"
+          ]
+        },
+        {
+          "text": "Spain",
+          "entities": [
+            "Madrid"
+          ]
+        },
+        {
+          "text": "Philippines",
+          "entities": [
+            "Manila"
+          ]
+        },
+        {
+          "text": "Iran",
+          "entities": [
+            "Mashhad"
+          ]
+        },
+        {
+          "text": "Indonesia",
+          "entities": [
+            "Medan"
+          ]
+        },
+        {
+          "text": "Mexico",
+          "entities": [
+            "Mexico City"
+          ]
+        },
+        {
+          "text": "Russia",
+          "entities": [
+            "Moscow"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Mumbai"
+          ]
+        },
+        {
+          "text": "Japan",
+          "entities": [
+            "Nagoya"
+          ]
+        },
+        {
+          "text": "Kenya",
+          "entities": [
+            "Nairobi"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Nanjing"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "New Delhi"
+          ]
+        },
+        {
+          "text": "United States",
+          "entities": [
+            "New York City"
+          ]
+        },
+        {
+          "text": "Nigeria",
+          "entities": [
+            "Onitsha"
+          ]
+        },
+        {
+          "text": "Japan",
+          "entities": [
+            "Osaka"
+          ]
+        },
+        {
+          "text": "France",
+          "entities": [
+            "Paris"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Pune"
+          ]
+        },
+        {
+          "text": "Saudi Arabia",
+          "entities": [
+            "Riyadh"
+          ]
+        },
+        {
+          "text": "Brazil",
+          "entities": [
+            "Rio de Janeiro"
+          ]
+        },
+        {
+          "text": "Russia",
+          "entities": [
+            "Saint Petersburg"
+          ]
+        },
+        {
+          "text": "Chile",
+          "entities": [
+            "Santiago"
+          ]
+        },
+        {
+          "text": "Dominican Republic",
+          "entities": [
+            "Santo Domingo"
+          ]
+        },
+        {
+          "text": "Brazil",
+          "entities": [
+            "Sao Paulo"
+          ]
+        },
+        {
+          "text": "South Korea",
+          "entities": [
+            "Seoul"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Shanghai"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Shenyang"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Shenzhen"
+          ]
+        },
+        {
+          "text": "Singapore",
+          "entities": [
+            "Singapore"
+          ]
+        },
+        {
+          "text": "India",
+          "entities": [
+            "Surat"
+          ]
+        },
+        {
+          "text": "Indonesia",
+          "entities": [
+            "Surabaya"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Suzhou"
+          ]
+        },
+        {
+          "text": "Australia",
+          "entities": [
+            "Sydney"
+          ]
+        },
+        {
+          "text": "Taiwan",
+          "entities": [
+            "Taipei"
+          ]
+        },
+        {
+          "text": "Iran",
+          "entities": [
+            "Tehran"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Tianjin"
+          ]
+        },
+        {
+          "text": "Japan",
+          "entities": [
+            "Tokyo"
+          ]
+        },
+        {
+          "text": "Canada",
+          "entities": [
+            "Toronto"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Wenzhou"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Wuhan"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Xi'an"
+          ]
+        },
+        {
+          "text": "Myanmar",
+          "entities": [
+            "Yangon"
+          ]
+        },
+        {
+          "text": "Cameroon",
+          "entities": [
+            "Yaounde"
+          ]
+        },
+        {
+          "text": "China",
+          "entities": [
+            "Zhengzhou"
+          ]
+        }
+      ],
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data. “Projected population of the top 100 most populous cities” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1130260.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-02",
+  "activeFilters": {}
+}

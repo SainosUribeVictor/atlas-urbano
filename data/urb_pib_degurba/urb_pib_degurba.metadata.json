@@ -1,0 +1,71 @@
+{
+  "chart": {
+    "title": "Share of population living in cities, towns and suburbs vs. GDP per capita",
+    "subtitle": "Estimated share of the population living in urban areas (the sum of cities  and towns and suburbs). GDP per capita is adjusted for inflation and differences in living costs between countries.",
+    "note": "Settlements are classified by population density and size, using harmonized definitions across countries ([Degree of Urbanisation Framework](https://human-settlement.emergency.copernicus.eu/degurba.php)). GDP per capita is expressed in international-$ at 2011 prices.",
+    "citation": "European Commission, Joint Research Centre (JRC) (2025); Bolt and van Zanden – Maddison Project Database 2023",
+    "originalChartUrl": "https://ourworldindata.org/grapher/share-of-the-population-living-in-urban-areas-vs-gdp-per-capita?v=1&csvType=full&useColumnShortNames=false",
+    "selection": []
+  },
+  "columns": {
+    "Share of population living in urban areas": {
+      "titleShort": "Share of population living in urban areas",
+      "titleLong": "Share of population living in urban areas - DEGURBA",
+      "descriptionShort": "Estimated share of the population living in urban areas (the sum of cities and towns and suburbs). Urban areas are identified using satellite imagery and population data, applying the same definitions across countries.",
+      "descriptionKey": "- The [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) classifies areas as cities, towns and suburbs, or rural areas based on population density and settlement size rather than administrative boundaries. Developed by six international organizations and endorsed by the UN Statistical Commission in 2020, it provides consistent definitions for comparing urbanization across countries.\n- Urban areas include both cities (at least 1,500 people per km², 50,000 total) and towns and suburbs (at least 300 people per km², 5,000 total).\n- The classification uses 1 km² grid cells, combining satellite imagery with census data to map where people actually live.\n- For 1950–1975, estimates use UN national statistics. From 1975 onwards, population is mapped to 1 km² grid cells using the [Global Human Settlement Layer](https://human-settlement.emergency.copernicus.eu/).\n- The [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) applies a single global standard, so urbanization rates may differ from country-reported figures, which use varying national definitions.\n- For small countries, values can change sharply when an entire area shifts from one classification to another.",
+      "descriptionProcessing": "Shares were calculated by dividing the area or population of each settlement type by the total, then multiplying by 100.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "1950-2020",
+      "type": "Numeric",
+      "owidVariableId": 1130235,
+      "shortName": "value__metric_popshare__location_type_urban_total__data_type_estimates",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with major processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with major processing by Our World in Data. “Share of population living in urban areas – DEGURBA” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1130235.metadata.json"
+    },
+    "GDP per capita": {
+      "titleShort": "GDP per capita",
+      "titleLong": "GDP per capita - Maddison Project Database – Long-run data in constant international-$",
+      "descriptionShort": "Average economic output per person in a country or region per year. This data is adjusted for inflation and differences in living costs between countries.",
+      "descriptionKey": "- GDP per capita is a comprehensive measure of people's average income. It helps compare income levels across countries and track how they change over time. It is especially useful for understanding trends in economic growth and living standards.\n- GDP per capita is calculated as the value of all final goods and services produced each year in a country (the gross domestic product), divided by the population. It represents the average economic output per person.\n- This indicator shows the large inequality between people in different countries. In the poorest countries, average incomes are below $1,000 per year; in rich countries, they are more than 50 times higher.\n- This data comes from the [Maddison Project Database](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023), which provides GDP per capita estimates for the _very long run_. Some country series extend as far back as 1 CE, and regional estimates start in 1820.\n- This work builds on the efforts of many researchers who have carefully reconstructed historical data on economic growth and population for individual countries. You can find the full list of sources in [the original dataset](https://dataverse.nl/api/access/datafile/421302).\n- This data is expressed in constant international dollars at 2011 prices to adjust for inflation and differences in living costs between countries. Read more in our article, [What are international dollars?](https://ourworldindata.org/international-dollars)\n- This dataset combines multiple purchasing power parity (PPP) benchmarks to ensure historical consistency and comparability over time. 1990 PPPs are used up to 1990, and 2011 PPPs are used from 2011 onward. For the years in between, they adjust the series to smoothly connect the two benchmarks. This approach preserves consistency with the original long-run estimates calculated by Angus Maddison.\n- Time series for former countries and territories are calculated forward by estimating values based on their last official borders.\n- For more frequently updated estimates since 1990, explore our chart of GDP per capita from the [World Bank](https://ourworldindata.org/grapher/gdp-per-capita-worldbank).",
+      "shortUnit": "$",
+      "unit": "international-$ in 2011 prices",
+      "timespan": "1-2022",
+      "type": "Numeric",
+      "owidVariableId": 900793,
+      "shortName": "gdp_per_capita",
+      "lastUpdated": "2024-04-26",
+      "nextUpdate": "2027-04-22",
+      "annotations": [
+        {
+          "text": "United States, Canada, Australia and New Zealand",
+          "entities": [
+            "Western offshoots (Maddison)"
+          ]
+        }
+      ],
+      "citationShort": "Bolt and van Zanden – Maddison Project Database 2023 – with minor processing by Our World in Data",
+      "citationLong": "Bolt and van Zanden – Maddison Project Database 2023 – with minor processing by Our World in Data. “GDP per capita – Maddison Project Database – Long-run data in constant international-$” [dataset]. Bolt and van Zanden, “Maddison Project Database 2023” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/900793.metadata.json"
+    },
+    "World region according to OWID": {
+      "titleShort": "World region according to OWID",
+      "titleLong": "World region according to OWID",
+      "descriptionShort": "Regions defined by Our World in Data, which are used in OWID charts and maps.",
+      "unit": "",
+      "timespan": "2023-2023",
+      "type": "Continent",
+      "owidVariableId": 900801,
+      "shortName": "owid_region",
+      "lastUpdated": "2023-01-01",
+      "citationShort": "Our World in Data",
+      "citationLong": "Our World in Data. “World region according to OWID” [dataset]. Our World in Data, “Regions” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/900801.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-02",
+  "activeFilters": {}
+}

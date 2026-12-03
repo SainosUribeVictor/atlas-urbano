@@ -1,0 +1,49 @@
+{
+  "chart": {
+    "title": "Share of urban and rural population using safely managed drinking water",
+    "subtitle": "A safely managed drinking water source is an improved water source that is located on premises, available when needed and free from contamination.",
+    "citation": "WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (2025)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/share-of-the-urban-and-rural-population-using-safely-managed-drinking-water-services?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "World"
+    ]
+  },
+  "columns": {
+    "Share of the urban population using safely managed drinking water": {
+      "titleShort": "Urban",
+      "titleLong": "Urban",
+      "descriptionShort": "Share of people using an improved drinking water source that is located on premises, available when needed, and free from fecal and priority chemical contamination.",
+      "descriptionKey": "- Easy and reliable access to drinking water is fundamental to human health and well-being. Improved drinking water sources reduce the risk of contamination and the spread of waterborne diseases.\n- Having access to water on premises and when needed reduces the time and effort spent collecting water, which frees up time for education, work, and participation in community life.\n- Safely managed drinking water services are defined as an improved drinking water source that is located on premises, available when needed, and free from fecal and priority chemical contamination.\n- This is the highest level of drinking water service and indicates reliable access to safe drinking water.\n- This data is provided by the WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (JMP). They compile data from nationally representative household surveys and censuses, administrative data, and service provider data. To learn more, see the [JMP Methodology](https://washdata.org/topics/methods/data-sources).\n- This data reflects actual service use, which is directly linked to health outcomes and can be consistently measured across countries using household surveys. It is possible to have access to water and sanitation infrastructure but not use it for daily needs. Therefore we refer to “use” or “using” rather than “access” to better reflect the underlying data.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "2000-2024",
+      "type": "Numeric",
+      "owidVariableId": 1132756,
+      "shortName": "wat_sm__residence_urban",
+      "lastUpdated": "2025-12-08",
+      "nextUpdate": "2027-12-08",
+      "citationShort": "WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (2025) – processed by Our World in Data",
+      "citationLong": "WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (2025) – processed by Our World in Data. “Urban – WHO/UNICEF JMP” [dataset]. World Health Organization/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene, “WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (JMP) 2000-2024 report” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1132756.metadata.json"
+    },
+    "Share of the rural population using safely managed drinking water": {
+      "titleShort": "Rural",
+      "titleLong": "Rural",
+      "descriptionShort": "Share of people using an improved drinking water source that is located on premises, available when needed, and free from fecal and priority chemical contamination.",
+      "descriptionKey": "- Easy and reliable access to drinking water is fundamental to human health and well-being. Improved drinking water sources reduce the risk of contamination and the spread of waterborne diseases.\n- Having access to water on premises and when needed reduces the time and effort spent collecting water, which frees up time for education, work, and participation in community life.\n- Safely managed drinking water services are defined as an improved drinking water source that is located on premises, available when needed, and free from fecal and priority chemical contamination.\n- This is the highest level of drinking water service and indicates reliable access to safe drinking water.\n- This data is provided by the WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (JMP). They compile data from nationally representative household surveys and censuses, administrative data, and service provider data. To learn more, see the [JMP Methodology](https://washdata.org/topics/methods/data-sources).\n- This data reflects actual service use, which is directly linked to health outcomes and can be consistently measured across countries using household surveys. It is possible to have access to water and sanitation infrastructure but not use it for daily needs. Therefore we refer to “use” or “using” rather than “access” to better reflect the underlying data.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "2000-2024",
+      "type": "Numeric",
+      "owidVariableId": 1132754,
+      "shortName": "wat_sm__residence_rural",
+      "lastUpdated": "2025-12-08",
+      "nextUpdate": "2027-12-08",
+      "citationShort": "WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (2025) – processed by Our World in Data",
+      "citationLong": "WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (2025) – processed by Our World in Data. “Rural – WHO/UNICEF JMP” [dataset]. World Health Organization/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene, “WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (JMP) 2000-2024 report” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1132754.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-02",
+  "activeFilters": {}
+}

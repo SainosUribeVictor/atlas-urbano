@@ -1,0 +1,88 @@
+{
+  "chart": {
+    "title": "Share of population living in urban and rural areas",
+    "subtitle": "Urban settlements here include cities as well as towns and suburbs.",
+    "note": "Settlements are classified by population density and size, using harmonized definitions across countries ([Degree of Urbanisation Framework](https://human-settlement.emergency.copernicus.eu/degurba.php)).",
+    "citation": "European Commission, Joint Research Centre (JRC) (2025)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/share-of-people-living-in-urban-and-rural-areas-degurba?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "World"
+    ]
+  },
+  "columns": {
+    "Share of population living in urban areas": {
+      "titleShort": "Share of population living in urban areas",
+      "titleLong": "Share of population living in urban areas - DEGURBA",
+      "descriptionShort": "Estimated share of the population living in urban areas (the sum of cities and towns and suburbs). Urban areas are identified using satellite imagery and population data, applying the same definitions across countries.",
+      "descriptionKey": "- The [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) classifies areas as cities, towns and suburbs, or rural areas based on population density and settlement size rather than administrative boundaries. Developed by six international organizations and endorsed by the UN Statistical Commission in 2020, it provides consistent definitions for comparing urbanization across countries.\n- Urban areas include both cities (at least 1,500 people per km², 50,000 total) and towns and suburbs (at least 300 people per km², 5,000 total).\n- The classification uses 1 km² grid cells, combining satellite imagery with census data to map where people actually live.\n- For 1950–1975, estimates use UN national statistics. From 1975 onwards, population is mapped to 1 km² grid cells using the [Global Human Settlement Layer](https://human-settlement.emergency.copernicus.eu/).\n- The [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) applies a single global standard, so urbanization rates may differ from country-reported figures, which use varying national definitions.\n- For small countries, values can change sharply when an entire area shifts from one classification to another.",
+      "descriptionProcessing": "Shares were calculated by dividing the area or population of each settlement type by the total, then multiplying by 100.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "1950-2020",
+      "type": "Numeric",
+      "owidVariableId": 1130235,
+      "shortName": "value__metric_popshare__location_type_urban_total__data_type_estimates",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with major processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with major processing by Our World in Data. “Share of population living in urban areas – DEGURBA” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1130235.metadata.json"
+    },
+    "Projected share of population living in urban areas": {
+      "titleShort": "Projected share of population living in urban areas",
+      "titleLong": "Projected share of population living in urban areas - DEGURBA",
+      "descriptionShort": "Projected share of the population living in urban areas (the sum of cities and towns and suburbs). Urban areas are identified using satellite imagery and population data, applying the same definitions across countries.",
+      "descriptionKey": "- The [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) classifies areas as cities, towns and suburbs, or rural areas based on population density and settlement size rather than administrative boundaries. Developed by six international organizations and endorsed by the UN Statistical Commission in 2020, it provides consistent definitions for comparing urbanization across countries.\n- Urban areas include both cities (at least 1,500 people per km², 50,000 total) and towns and suburbs (at least 300 people per km², 5,000 total).\n- The classification uses 1 km² grid cells, combining satellite imagery with census data to map where people actually live.\n- Projections use the [CRISP spatial model](https://www.researchgate.net/publication/384062691_Calibration_of_the_CRISP_model_A_global_assessment_of_local_built-up_area_presence) at 1 km² resolution, following the UN World Population Prospects 2024 medium scenario.\n- The [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) applies a single global standard, so urbanization rates may differ from country-reported figures, which use varying national definitions.\n- For small countries, values can change sharply when an entire area shifts from one classification to another.",
+      "descriptionProcessing": "Shares were calculated by dividing the area or population of each settlement type by the total, then multiplying by 100.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "2020-2100",
+      "type": "Numeric",
+      "owidVariableId": 1130236,
+      "shortName": "value__metric_popshare__location_type_urban_total__data_type_projections",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with major processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with major processing by Our World in Data. “Projected share of population living in urban areas – DEGURBA” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1130236.metadata.json"
+    },
+    "Share of population living in rural areas": {
+      "titleShort": "Share of population living in rural areas",
+      "titleLong": "Share of population living in rural areas - DEGURBA",
+      "descriptionShort": "Estimated share of the population living in rural areas. Rural areas are identified using satellite imagery and population data, applying the same definitions across countries.",
+      "descriptionKey": "- The [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) classifies areas as cities, towns and suburbs, or rural areas based on population density and settlement size rather than administrative boundaries. Developed by six international organizations and endorsed by the UN Statistical Commission in 2020, it provides consistent definitions for comparing urbanization across countries.\n- Rural areas are places with less than 300 people per km² or a total population of less than 5,000.\n- The classification uses 1 km² grid cells, combining satellite imagery with census data to map where people actually live.\n- For 1950–1975, estimates use UN national statistics. From 1975 onwards, population is mapped to 1 km² grid cells using the [Global Human Settlement Layer](https://human-settlement.emergency.copernicus.eu/).\n- The [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) applies a single global standard, so urbanization rates may differ from country-reported figures, which use varying national definitions.\n- For small countries, values can change sharply when an entire area shifts from one classification to another.",
+      "descriptionProcessing": "Shares were calculated by dividing the area or population of each settlement type by the total, then multiplying by 100.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "1950-2020",
+      "type": "Numeric",
+      "owidVariableId": 1130230,
+      "shortName": "value__metric_popshare__location_type_rural_total__data_type_estimates",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with major processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with major processing by Our World in Data. “Share of population living in rural areas – DEGURBA” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1130230.metadata.json"
+    },
+    "Projected share of population living in rural areas": {
+      "titleShort": "Projected share of population living in rural areas",
+      "titleLong": "Projected share of population living in rural areas - DEGURBA",
+      "descriptionShort": "Projected share of the population living in rural areas. Rural areas are identified using satellite imagery and population data, applying the same definitions across countries.",
+      "descriptionKey": "- The [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) classifies areas as cities, towns and suburbs, or rural areas based on population density and settlement size rather than administrative boundaries. Developed by six international organizations and endorsed by the UN Statistical Commission in 2020, it provides consistent definitions for comparing urbanization across countries.\n- Rural areas are places with less than 300 people per km² or a total population of less than 5,000.\n- The classification uses 1 km² grid cells, combining satellite imagery with census data to map where people actually live.\n- Projections use the [CRISP spatial model](https://www.researchgate.net/publication/384062691_Calibration_of_the_CRISP_model_A_global_assessment_of_local_built-up_area_presence) at 1 km² resolution, following the UN World Population Prospects 2024 medium scenario.\n- The [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) applies a single global standard, so urbanization rates may differ from country-reported figures, which use varying national definitions.\n- For small countries, values can change sharply when an entire area shifts from one classification to another.",
+      "descriptionProcessing": "Shares were calculated by dividing the area or population of each settlement type by the total, then multiplying by 100.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "2020-2100",
+      "type": "Numeric",
+      "owidVariableId": 1130231,
+      "shortName": "value__metric_popshare__location_type_rural_total__data_type_projections",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with major processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with major processing by Our World in Data. “Projected share of population living in rural areas – DEGURBA” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1130231.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-02",
+  "activeFilters": {}
+}

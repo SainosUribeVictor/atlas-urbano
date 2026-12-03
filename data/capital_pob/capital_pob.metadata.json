@@ -1,0 +1,2255 @@
+{
+  "chart": {
+    "title": "Number of people living in the capital city",
+    "subtitle": "City boundaries are defined using a consistent global approach based on satellite imagery and population data.",
+    "note": "Because city boundaries follow a standardized global approach rather than national definitions, estimates may differ from official country figures.",
+    "citation": "European Commission, Joint Research Centre (JRC) (2025)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/number-of-people-living-in-the-capital-city-european-commission?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "Japan",
+      "Indonesia",
+      "Bangladesh",
+      "India",
+      "Egypt",
+      "Philippines",
+      "Angola"
+    ]
+  },
+  "columns": {
+    "Population of the capital city (projected)": {
+      "titleShort": "Projected population of the capital city",
+      "titleLong": "Projected population of the capital city",
+      "descriptionShort": "Projected total number of people living in the country's capital city. City boundaries are defined using a consistent global approach based on satellite imagery and population data.",
+      "descriptionKey": "- Projected total population living in the country's capital city, based on the GHSL modeling framework anchored to UN World Population Prospects 2022.\n- Cities are defined as areas with at least 1,500 people per km² and a total population of at least 50,000, identified using the [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) framework based on satellite imagery and census data.\n- City boundaries are fixed at their 2025 extent across all years, so historical values reflect conditions within today's boundaries. This can make fast-growing cities appear less dense in earlier periods.\n- Cities are also split at country borders, so a city that straddles two countries will appear as two separate entries.\n- City boundaries are model-derived and may not match official administrative limits. Data quality varies by region and tends to be lower where census data is sparse or outdated.\n- The underlying population figures have been rescaled to match UN World Population Prospects 2022 national totals, so country-level numbers are consistent with UN estimates.\n- Projections use the [CRISP spatial model](https://www.researchgate.net/publication/384062691_Calibration_of_the_CRISP_model_A_global_assessment_of_local_built-up_area_presence) at 1 km² resolution, following the UN World Population Prospects 2024 medium scenario.\n- Where a country has multiple capital cities, the population shown is for the administrative capital.",
+      "unit": "people",
+      "timespan": "2020-2100",
+      "type": "Numeric",
+      "owidVariableId": 1130258,
+      "shortName": "urban_pop_projections",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "annotations": [
+        {
+          "text": "Kabul",
+          "entities": [
+            "Afghanistan"
+          ]
+        },
+        {
+          "text": "Tirana",
+          "entities": [
+            "Albania"
+          ]
+        },
+        {
+          "text": "Algiers",
+          "entities": [
+            "Algeria"
+          ]
+        },
+        {
+          "text": "Luanda",
+          "entities": [
+            "Angola"
+          ]
+        },
+        {
+          "text": "Buenos Aires",
+          "entities": [
+            "Argentina"
+          ]
+        },
+        {
+          "text": "Yerevan",
+          "entities": [
+            "Armenia"
+          ]
+        },
+        {
+          "text": "Oranjestad",
+          "entities": [
+            "Aruba"
+          ]
+        },
+        {
+          "text": "Canberra",
+          "entities": [
+            "Australia"
+          ]
+        },
+        {
+          "text": "Vienna",
+          "entities": [
+            "Austria"
+          ]
+        },
+        {
+          "text": "Baku",
+          "entities": [
+            "Azerbaijan"
+          ]
+        },
+        {
+          "text": "Nassau",
+          "entities": [
+            "Bahamas"
+          ]
+        },
+        {
+          "text": "Manama",
+          "entities": [
+            "Bahrain"
+          ]
+        },
+        {
+          "text": "Dhaka",
+          "entities": [
+            "Bangladesh"
+          ]
+        },
+        {
+          "text": "Bridgetown",
+          "entities": [
+            "Barbados"
+          ]
+        },
+        {
+          "text": "Minsk",
+          "entities": [
+            "Belarus"
+          ]
+        },
+        {
+          "text": "Brussels",
+          "entities": [
+            "Belgium"
+          ]
+        },
+        {
+          "text": "Porto-Novo",
+          "entities": [
+            "Benin"
+          ]
+        },
+        {
+          "text": "La Paz",
+          "entities": [
+            "Bolivia"
+          ]
+        },
+        {
+          "text": "Sarajevo",
+          "entities": [
+            "Bosnia and Herzegovina"
+          ]
+        },
+        {
+          "text": "Gaborone",
+          "entities": [
+            "Botswana"
+          ]
+        },
+        {
+          "text": "Brasilia",
+          "entities": [
+            "Brazil"
+          ]
+        },
+        {
+          "text": "Bandar Seri Begawan",
+          "entities": [
+            "Brunei"
+          ]
+        },
+        {
+          "text": "Sofia",
+          "entities": [
+            "Bulgaria"
+          ]
+        },
+        {
+          "text": "Ouagadougou",
+          "entities": [
+            "Burkina Faso"
+          ]
+        },
+        {
+          "text": "Gitega",
+          "entities": [
+            "Burundi"
+          ]
+        },
+        {
+          "text": "Phnom Penh",
+          "entities": [
+            "Cambodia"
+          ]
+        },
+        {
+          "text": "Yaoundé",
+          "entities": [
+            "Cameroon"
+          ]
+        },
+        {
+          "text": "Ottawa",
+          "entities": [
+            "Canada"
+          ]
+        },
+        {
+          "text": "Bangui",
+          "entities": [
+            "Central African Republic"
+          ]
+        },
+        {
+          "text": "N'Djamena",
+          "entities": [
+            "Chad"
+          ]
+        },
+        {
+          "text": "Santiago",
+          "entities": [
+            "Chile"
+          ]
+        },
+        {
+          "text": "Beijing",
+          "entities": [
+            "China"
+          ]
+        },
+        {
+          "text": "Bogota",
+          "entities": [
+            "Colombia"
+          ]
+        },
+        {
+          "text": "Moroni",
+          "entities": [
+            "Comoros"
+          ]
+        },
+        {
+          "text": "San José",
+          "entities": [
+            "Costa Rica"
+          ]
+        },
+        {
+          "text": "Zagreb",
+          "entities": [
+            "Croatia"
+          ]
+        },
+        {
+          "text": "Havana",
+          "entities": [
+            "Cuba"
+          ]
+        },
+        {
+          "text": "Willemstad",
+          "entities": [
+            "Curacao"
+          ]
+        },
+        {
+          "text": "Strovolos [Nicosia]",
+          "entities": [
+            "Cyprus"
+          ]
+        },
+        {
+          "text": "Prague",
+          "entities": [
+            "Czechia"
+          ]
+        },
+        {
+          "text": "Yamoussoukro",
+          "entities": [
+            "Cote d'Ivoire"
+          ]
+        },
+        {
+          "text": "Kinshasa",
+          "entities": [
+            "Democratic Republic of Congo"
+          ]
+        },
+        {
+          "text": "Copenhagen",
+          "entities": [
+            "Denmark"
+          ]
+        },
+        {
+          "text": "Djibouti",
+          "entities": [
+            "Djibouti"
+          ]
+        },
+        {
+          "text": "Santo Domingo",
+          "entities": [
+            "Dominican Republic"
+          ]
+        },
+        {
+          "text": "Quito",
+          "entities": [
+            "Ecuador"
+          ]
+        },
+        {
+          "text": "Cairo",
+          "entities": [
+            "Egypt"
+          ]
+        },
+        {
+          "text": "San Salvador",
+          "entities": [
+            "El Salvador"
+          ]
+        },
+        {
+          "text": "Malabo",
+          "entities": [
+            "Equatorial Guinea"
+          ]
+        },
+        {
+          "text": "Asmara",
+          "entities": [
+            "Eritrea"
+          ]
+        },
+        {
+          "text": "Tallinn",
+          "entities": [
+            "Estonia"
+          ]
+        },
+        {
+          "text": "Addis Ababa",
+          "entities": [
+            "Ethiopia"
+          ]
+        },
+        {
+          "text": "Suva",
+          "entities": [
+            "Fiji"
+          ]
+        },
+        {
+          "text": "Helsinki",
+          "entities": [
+            "Finland"
+          ]
+        },
+        {
+          "text": "Paris",
+          "entities": [
+            "France"
+          ]
+        },
+        {
+          "text": "Cayenne",
+          "entities": [
+            "French Guiana"
+          ]
+        },
+        {
+          "text": "Papeete",
+          "entities": [
+            "French Polynesia"
+          ]
+        },
+        {
+          "text": "Libreville",
+          "entities": [
+            "Gabon"
+          ]
+        },
+        {
+          "text": "Tbilisi",
+          "entities": [
+            "Georgia"
+          ]
+        },
+        {
+          "text": "Berlin",
+          "entities": [
+            "Germany"
+          ]
+        },
+        {
+          "text": "Accra",
+          "entities": [
+            "Ghana"
+          ]
+        },
+        {
+          "text": "Athens",
+          "entities": [
+            "Greece"
+          ]
+        },
+        {
+          "text": "Guatemala City",
+          "entities": [
+            "Guatemala"
+          ]
+        },
+        {
+          "text": "Bissau",
+          "entities": [
+            "Guinea-Bissau"
+          ]
+        },
+        {
+          "text": "Georgetown",
+          "entities": [
+            "Guyana"
+          ]
+        },
+        {
+          "text": "Port-au-Prince",
+          "entities": [
+            "Haiti"
+          ]
+        },
+        {
+          "text": "Tegucigalpa",
+          "entities": [
+            "Honduras"
+          ]
+        },
+        {
+          "text": "Budapest",
+          "entities": [
+            "Hungary"
+          ]
+        },
+        {
+          "text": "Reykjavik",
+          "entities": [
+            "Iceland"
+          ]
+        },
+        {
+          "text": "New Delhi",
+          "entities": [
+            "India"
+          ]
+        },
+        {
+          "text": "Jakarta",
+          "entities": [
+            "Indonesia"
+          ]
+        },
+        {
+          "text": "Tehran",
+          "entities": [
+            "Iran"
+          ]
+        },
+        {
+          "text": "Baghdad",
+          "entities": [
+            "Iraq"
+          ]
+        },
+        {
+          "text": "Dublin",
+          "entities": [
+            "Ireland"
+          ]
+        },
+        {
+          "text": "Jerusalem",
+          "entities": [
+            "Israel"
+          ]
+        },
+        {
+          "text": "Rome",
+          "entities": [
+            "Italy"
+          ]
+        },
+        {
+          "text": "Kingston",
+          "entities": [
+            "Jamaica"
+          ]
+        },
+        {
+          "text": "Tokyo",
+          "entities": [
+            "Japan"
+          ]
+        },
+        {
+          "text": "St. Helier",
+          "entities": [
+            "Jersey"
+          ]
+        },
+        {
+          "text": "Amman",
+          "entities": [
+            "Jordan"
+          ]
+        },
+        {
+          "text": "Astana",
+          "entities": [
+            "Kazakhstan"
+          ]
+        },
+        {
+          "text": "Nairobi",
+          "entities": [
+            "Kenya"
+          ]
+        },
+        {
+          "text": "Pristina",
+          "entities": [
+            "Kosovo"
+          ]
+        },
+        {
+          "text": "Kuwait City",
+          "entities": [
+            "Kuwait"
+          ]
+        },
+        {
+          "text": "Bishkek",
+          "entities": [
+            "Kyrgyzstan"
+          ]
+        },
+        {
+          "text": "Vientiane",
+          "entities": [
+            "Laos"
+          ]
+        },
+        {
+          "text": "Riga",
+          "entities": [
+            "Latvia"
+          ]
+        },
+        {
+          "text": "Beirut",
+          "entities": [
+            "Lebanon"
+          ]
+        },
+        {
+          "text": "Maseru",
+          "entities": [
+            "Lesotho"
+          ]
+        },
+        {
+          "text": "Monrovia",
+          "entities": [
+            "Liberia"
+          ]
+        },
+        {
+          "text": "Tripoli",
+          "entities": [
+            "Libya"
+          ]
+        },
+        {
+          "text": "Vilnius",
+          "entities": [
+            "Lithuania"
+          ]
+        },
+        {
+          "text": "Luxembourg",
+          "entities": [
+            "Luxembourg"
+          ]
+        },
+        {
+          "text": "Antananarivo",
+          "entities": [
+            "Madagascar"
+          ]
+        },
+        {
+          "text": "Lilongwe",
+          "entities": [
+            "Malawi"
+          ]
+        },
+        {
+          "text": "Putrajaya",
+          "entities": [
+            "Malaysia"
+          ]
+        },
+        {
+          "text": "Malé",
+          "entities": [
+            "Maldives"
+          ]
+        },
+        {
+          "text": "Bamako",
+          "entities": [
+            "Mali"
+          ]
+        },
+        {
+          "text": "Valletta",
+          "entities": [
+            "Malta"
+          ]
+        },
+        {
+          "text": "Nouakchott",
+          "entities": [
+            "Mauritania"
+          ]
+        },
+        {
+          "text": "Port Louis",
+          "entities": [
+            "Mauritius"
+          ]
+        },
+        {
+          "text": "Mamoudzou",
+          "entities": [
+            "Mayotte"
+          ]
+        },
+        {
+          "text": "Chișinău",
+          "entities": [
+            "Moldova"
+          ]
+        },
+        {
+          "text": "Ulaanbaatar",
+          "entities": [
+            "Mongolia"
+          ]
+        },
+        {
+          "text": "Podgorica",
+          "entities": [
+            "Montenegro"
+          ]
+        },
+        {
+          "text": "Rabat",
+          "entities": [
+            "Morocco"
+          ]
+        },
+        {
+          "text": "Maputo",
+          "entities": [
+            "Mozambique"
+          ]
+        },
+        {
+          "text": "Pyinmana [Nay Pyi Taw]",
+          "entities": [
+            "Myanmar"
+          ]
+        },
+        {
+          "text": "Mexico City",
+          "entities": [
+            "Mexico"
+          ]
+        },
+        {
+          "text": "Windhoek",
+          "entities": [
+            "Namibia"
+          ]
+        },
+        {
+          "text": "Kathmandu",
+          "entities": [
+            "Nepal"
+          ]
+        },
+        {
+          "text": "The Hague",
+          "entities": [
+            "Netherlands"
+          ]
+        },
+        {
+          "text": "Nouméa",
+          "entities": [
+            "New Caledonia"
+          ]
+        },
+        {
+          "text": "Wellington",
+          "entities": [
+            "New Zealand"
+          ]
+        },
+        {
+          "text": "Managua",
+          "entities": [
+            "Nicaragua"
+          ]
+        },
+        {
+          "text": "Niamey",
+          "entities": [
+            "Niger"
+          ]
+        },
+        {
+          "text": "Abuja",
+          "entities": [
+            "Nigeria"
+          ]
+        },
+        {
+          "text": "P'yŏngyang",
+          "entities": [
+            "North Korea"
+          ]
+        },
+        {
+          "text": "Skopje",
+          "entities": [
+            "North Macedonia"
+          ]
+        },
+        {
+          "text": "Nicosia",
+          "entities": [
+            "Northern Cyprus"
+          ]
+        },
+        {
+          "text": "Oslo",
+          "entities": [
+            "Norway"
+          ]
+        },
+        {
+          "text": "Muscat",
+          "entities": [
+            "Oman"
+          ]
+        },
+        {
+          "text": "Islamabad",
+          "entities": [
+            "Pakistan"
+          ]
+        },
+        {
+          "text": "Ramallah",
+          "entities": [
+            "Palestine"
+          ]
+        },
+        {
+          "text": "Panama City",
+          "entities": [
+            "Panama"
+          ]
+        },
+        {
+          "text": "Port Moresby",
+          "entities": [
+            "Papua New Guinea"
+          ]
+        },
+        {
+          "text": "Asuncion",
+          "entities": [
+            "Paraguay"
+          ]
+        },
+        {
+          "text": "Lima",
+          "entities": [
+            "Peru"
+          ]
+        },
+        {
+          "text": "Manila",
+          "entities": [
+            "Philippines"
+          ]
+        },
+        {
+          "text": "Warsaw",
+          "entities": [
+            "Poland"
+          ]
+        },
+        {
+          "text": "Lisbon",
+          "entities": [
+            "Portugal"
+          ]
+        },
+        {
+          "text": "Bayamón [San Juan]",
+          "entities": [
+            "Puerto Rico"
+          ]
+        },
+        {
+          "text": "Doha",
+          "entities": [
+            "Qatar"
+          ]
+        },
+        {
+          "text": "Brazzaville",
+          "entities": [
+            "Congo"
+          ]
+        },
+        {
+          "text": "Bucharest",
+          "entities": [
+            "Romania"
+          ]
+        },
+        {
+          "text": "Moscow",
+          "entities": [
+            "Russia"
+          ]
+        },
+        {
+          "text": "Kigali",
+          "entities": [
+            "Rwanda"
+          ]
+        },
+        {
+          "text": "Saint-Denis",
+          "entities": [
+            "Reunion"
+          ]
+        },
+        {
+          "text": "Apia",
+          "entities": [
+            "Samoa"
+          ]
+        },
+        {
+          "text": "Riyadh",
+          "entities": [
+            "Saudi Arabia"
+          ]
+        },
+        {
+          "text": "Dakar",
+          "entities": [
+            "Senegal"
+          ]
+        },
+        {
+          "text": "Belgrade",
+          "entities": [
+            "Serbia"
+          ]
+        },
+        {
+          "text": "Freetown",
+          "entities": [
+            "Sierra Leone"
+          ]
+        },
+        {
+          "text": "Singapore",
+          "entities": [
+            "Singapore"
+          ]
+        },
+        {
+          "text": "Bratislava",
+          "entities": [
+            "Slovakia"
+          ]
+        },
+        {
+          "text": "Ljubljana",
+          "entities": [
+            "Slovenia"
+          ]
+        },
+        {
+          "text": "Honiara",
+          "entities": [
+            "Solomon Islands"
+          ]
+        },
+        {
+          "text": "Mogadishu",
+          "entities": [
+            "Somalia"
+          ]
+        },
+        {
+          "text": "Pretoria",
+          "entities": [
+            "South Africa"
+          ]
+        },
+        {
+          "text": "Seoul",
+          "entities": [
+            "South Korea"
+          ]
+        },
+        {
+          "text": "Juba",
+          "entities": [
+            "South Sudan"
+          ]
+        },
+        {
+          "text": "Madrid",
+          "entities": [
+            "Spain"
+          ]
+        },
+        {
+          "text": "Colombo [Sri Jayawardenepura Kotte]",
+          "entities": [
+            "Sri Lanka"
+          ]
+        },
+        {
+          "text": "Khartoum",
+          "entities": [
+            "Sudan"
+          ]
+        },
+        {
+          "text": "Paramaribo",
+          "entities": [
+            "Suriname"
+          ]
+        },
+        {
+          "text": "Stockholm",
+          "entities": [
+            "Sweden"
+          ]
+        },
+        {
+          "text": "Bern",
+          "entities": [
+            "Switzerland"
+          ]
+        },
+        {
+          "text": "Damascus",
+          "entities": [
+            "Syria"
+          ]
+        },
+        {
+          "text": "São Tomé",
+          "entities": [
+            "Sao Tome and Principe"
+          ]
+        },
+        {
+          "text": "Taipei",
+          "entities": [
+            "Taiwan"
+          ]
+        },
+        {
+          "text": "Dushanbe",
+          "entities": [
+            "Tajikistan"
+          ]
+        },
+        {
+          "text": "Dodoma",
+          "entities": [
+            "Tanzania"
+          ]
+        },
+        {
+          "text": "Bangkok",
+          "entities": [
+            "Thailand"
+          ]
+        },
+        {
+          "text": "Dili",
+          "entities": [
+            "East Timor"
+          ]
+        },
+        {
+          "text": "Lomé",
+          "entities": [
+            "Togo"
+          ]
+        },
+        {
+          "text": "Nuku'alofa",
+          "entities": [
+            "Tonga"
+          ]
+        },
+        {
+          "text": "Port of Spain",
+          "entities": [
+            "Trinidad and Tobago"
+          ]
+        },
+        {
+          "text": "Tunis",
+          "entities": [
+            "Tunisia"
+          ]
+        },
+        {
+          "text": "Ankara",
+          "entities": [
+            "Turkey"
+          ]
+        },
+        {
+          "text": "Ashgabat",
+          "entities": [
+            "Turkmenistan"
+          ]
+        },
+        {
+          "text": "Kampala",
+          "entities": [
+            "Uganda"
+          ]
+        },
+        {
+          "text": "Kyiv",
+          "entities": [
+            "Ukraine"
+          ]
+        },
+        {
+          "text": "Abu Dhabi",
+          "entities": [
+            "United Arab Emirates"
+          ]
+        },
+        {
+          "text": "London",
+          "entities": [
+            "United Kingdom"
+          ]
+        },
+        {
+          "text": "Washington",
+          "entities": [
+            "United States"
+          ]
+        },
+        {
+          "text": "Montevideo",
+          "entities": [
+            "Uruguay"
+          ]
+        },
+        {
+          "text": "Tashkent",
+          "entities": [
+            "Uzbekistan"
+          ]
+        },
+        {
+          "text": "Port Vila",
+          "entities": [
+            "Vanuatu"
+          ]
+        },
+        {
+          "text": "Caracas",
+          "entities": [
+            "Venezuela"
+          ]
+        },
+        {
+          "text": "Hanoi",
+          "entities": [
+            "Vietnam"
+          ]
+        },
+        {
+          "text": "Sana'a",
+          "entities": [
+            "Yemen"
+          ]
+        },
+        {
+          "text": "Lusaka",
+          "entities": [
+            "Zambia"
+          ]
+        },
+        {
+          "text": "Harare",
+          "entities": [
+            "Zimbabwe"
+          ]
+        }
+      ],
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data. “Projected population of the capital city” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1130258.metadata.json"
+    },
+    "Population of the capital city": {
+      "titleShort": "Population of the capital city",
+      "titleLong": "Population of the capital city",
+      "descriptionShort": "Total number of people living in the country's capital city. City boundaries are defined using a consistent global approach based on satellite imagery and population data.",
+      "descriptionKey": "- Estimated total population living in the country's capital city, based on satellite imagery and census data.\n- Cities are defined as areas with at least 1,500 people per km² and a total population of at least 50,000, identified using the [Degree of Urbanization](https://human-settlement.emergency.copernicus.eu/degurba.php) framework based on satellite imagery and census data.\n- City boundaries are fixed at their 2025 extent across all years, so historical values reflect conditions within today's boundaries. This can make fast-growing cities appear less dense in earlier periods.\n- Cities are also split at country borders, so a city that straddles two countries will appear as two separate entries.\n- City boundaries are model-derived and may not match official administrative limits. Data quality varies by region and tends to be lower where census data is sparse or outdated.\n- The underlying population figures have been rescaled to match UN World Population Prospects 2022 national totals, so country-level numbers are consistent with UN estimates.\n- For 1950–1975, estimates use UN national statistics. From 1975 onwards, population is mapped to 1 km² grid cells using the [Global Human Settlement Layer (GHSL)](https://human-settlement.emergency.copernicus.eu/).\n- Where a country has multiple capital cities, the population shown is for the administrative capital.\n- Historical figures that the producer rates as low plausibility are not shown, and appear as gaps.",
+      "descriptionProcessing": "The producer rates how plausible each city's population figure is, on a four-point scale from low to very high. We do not show the historical figures it rates as \"low\", leaving those years blank rather than estimating them. Projected values are kept as published, because for future years a low rating usually reflects ordinary forecast uncertainty.",
+      "unit": "people",
+      "timespan": "1950-2020",
+      "type": "Numeric",
+      "owidVariableId": 1130254,
+      "shortName": "urban_pop_estimates",
+      "lastUpdated": "2025-12-10",
+      "nextUpdate": "2026-12-10",
+      "annotations": [
+        {
+          "text": "Kabul",
+          "entities": [
+            "Afghanistan"
+          ]
+        },
+        {
+          "text": "Tirana",
+          "entities": [
+            "Albania"
+          ]
+        },
+        {
+          "text": "Algiers",
+          "entities": [
+            "Algeria"
+          ]
+        },
+        {
+          "text": "Luanda",
+          "entities": [
+            "Angola"
+          ]
+        },
+        {
+          "text": "Buenos Aires",
+          "entities": [
+            "Argentina"
+          ]
+        },
+        {
+          "text": "Yerevan",
+          "entities": [
+            "Armenia"
+          ]
+        },
+        {
+          "text": "Oranjestad",
+          "entities": [
+            "Aruba"
+          ]
+        },
+        {
+          "text": "Canberra",
+          "entities": [
+            "Australia"
+          ]
+        },
+        {
+          "text": "Vienna",
+          "entities": [
+            "Austria"
+          ]
+        },
+        {
+          "text": "Baku",
+          "entities": [
+            "Azerbaijan"
+          ]
+        },
+        {
+          "text": "Nassau",
+          "entities": [
+            "Bahamas"
+          ]
+        },
+        {
+          "text": "Manama",
+          "entities": [
+            "Bahrain"
+          ]
+        },
+        {
+          "text": "Dhaka",
+          "entities": [
+            "Bangladesh"
+          ]
+        },
+        {
+          "text": "Bridgetown",
+          "entities": [
+            "Barbados"
+          ]
+        },
+        {
+          "text": "Minsk",
+          "entities": [
+            "Belarus"
+          ]
+        },
+        {
+          "text": "Brussels",
+          "entities": [
+            "Belgium"
+          ]
+        },
+        {
+          "text": "Porto-Novo",
+          "entities": [
+            "Benin"
+          ]
+        },
+        {
+          "text": "La Paz",
+          "entities": [
+            "Bolivia"
+          ]
+        },
+        {
+          "text": "Sarajevo",
+          "entities": [
+            "Bosnia and Herzegovina"
+          ]
+        },
+        {
+          "text": "Gaborone",
+          "entities": [
+            "Botswana"
+          ]
+        },
+        {
+          "text": "Brasilia",
+          "entities": [
+            "Brazil"
+          ]
+        },
+        {
+          "text": "Bandar Seri Begawan",
+          "entities": [
+            "Brunei"
+          ]
+        },
+        {
+          "text": "Sofia",
+          "entities": [
+            "Bulgaria"
+          ]
+        },
+        {
+          "text": "Ouagadougou",
+          "entities": [
+            "Burkina Faso"
+          ]
+        },
+        {
+          "text": "Gitega",
+          "entities": [
+            "Burundi"
+          ]
+        },
+        {
+          "text": "Phnom Penh",
+          "entities": [
+            "Cambodia"
+          ]
+        },
+        {
+          "text": "Yaoundé",
+          "entities": [
+            "Cameroon"
+          ]
+        },
+        {
+          "text": "Ottawa",
+          "entities": [
+            "Canada"
+          ]
+        },
+        {
+          "text": "Bangui",
+          "entities": [
+            "Central African Republic"
+          ]
+        },
+        {
+          "text": "N'Djamena",
+          "entities": [
+            "Chad"
+          ]
+        },
+        {
+          "text": "Santiago",
+          "entities": [
+            "Chile"
+          ]
+        },
+        {
+          "text": "Beijing",
+          "entities": [
+            "China"
+          ]
+        },
+        {
+          "text": "Bogota",
+          "entities": [
+            "Colombia"
+          ]
+        },
+        {
+          "text": "Moroni",
+          "entities": [
+            "Comoros"
+          ]
+        },
+        {
+          "text": "San José",
+          "entities": [
+            "Costa Rica"
+          ]
+        },
+        {
+          "text": "Zagreb",
+          "entities": [
+            "Croatia"
+          ]
+        },
+        {
+          "text": "Havana",
+          "entities": [
+            "Cuba"
+          ]
+        },
+        {
+          "text": "Willemstad",
+          "entities": [
+            "Curacao"
+          ]
+        },
+        {
+          "text": "Strovolos [Nicosia]",
+          "entities": [
+            "Cyprus"
+          ]
+        },
+        {
+          "text": "Prague",
+          "entities": [
+            "Czechia"
+          ]
+        },
+        {
+          "text": "Yamoussoukro",
+          "entities": [
+            "Cote d'Ivoire"
+          ]
+        },
+        {
+          "text": "Kinshasa",
+          "entities": [
+            "Democratic Republic of Congo"
+          ]
+        },
+        {
+          "text": "Copenhagen",
+          "entities": [
+            "Denmark"
+          ]
+        },
+        {
+          "text": "Djibouti",
+          "entities": [
+            "Djibouti"
+          ]
+        },
+        {
+          "text": "Santo Domingo",
+          "entities": [
+            "Dominican Republic"
+          ]
+        },
+        {
+          "text": "Quito",
+          "entities": [
+            "Ecuador"
+          ]
+        },
+        {
+          "text": "Cairo",
+          "entities": [
+            "Egypt"
+          ]
+        },
+        {
+          "text": "San Salvador",
+          "entities": [
+            "El Salvador"
+          ]
+        },
+        {
+          "text": "Malabo",
+          "entities": [
+            "Equatorial Guinea"
+          ]
+        },
+        {
+          "text": "Asmara",
+          "entities": [
+            "Eritrea"
+          ]
+        },
+        {
+          "text": "Tallinn",
+          "entities": [
+            "Estonia"
+          ]
+        },
+        {
+          "text": "Addis Ababa",
+          "entities": [
+            "Ethiopia"
+          ]
+        },
+        {
+          "text": "Suva",
+          "entities": [
+            "Fiji"
+          ]
+        },
+        {
+          "text": "Helsinki",
+          "entities": [
+            "Finland"
+          ]
+        },
+        {
+          "text": "Paris",
+          "entities": [
+            "France"
+          ]
+        },
+        {
+          "text": "Cayenne",
+          "entities": [
+            "French Guiana"
+          ]
+        },
+        {
+          "text": "Papeete",
+          "entities": [
+            "French Polynesia"
+          ]
+        },
+        {
+          "text": "Libreville",
+          "entities": [
+            "Gabon"
+          ]
+        },
+        {
+          "text": "Tbilisi",
+          "entities": [
+            "Georgia"
+          ]
+        },
+        {
+          "text": "Berlin",
+          "entities": [
+            "Germany"
+          ]
+        },
+        {
+          "text": "Accra",
+          "entities": [
+            "Ghana"
+          ]
+        },
+        {
+          "text": "Athens",
+          "entities": [
+            "Greece"
+          ]
+        },
+        {
+          "text": "Guatemala City",
+          "entities": [
+            "Guatemala"
+          ]
+        },
+        {
+          "text": "Bissau",
+          "entities": [
+            "Guinea-Bissau"
+          ]
+        },
+        {
+          "text": "Georgetown",
+          "entities": [
+            "Guyana"
+          ]
+        },
+        {
+          "text": "Port-au-Prince",
+          "entities": [
+            "Haiti"
+          ]
+        },
+        {
+          "text": "Tegucigalpa",
+          "entities": [
+            "Honduras"
+          ]
+        },
+        {
+          "text": "Budapest",
+          "entities": [
+            "Hungary"
+          ]
+        },
+        {
+          "text": "Reykjavik",
+          "entities": [
+            "Iceland"
+          ]
+        },
+        {
+          "text": "New Delhi",
+          "entities": [
+            "India"
+          ]
+        },
+        {
+          "text": "Jakarta",
+          "entities": [
+            "Indonesia"
+          ]
+        },
+        {
+          "text": "Tehran",
+          "entities": [
+            "Iran"
+          ]
+        },
+        {
+          "text": "Baghdad",
+          "entities": [
+            "Iraq"
+          ]
+        },
+        {
+          "text": "Dublin",
+          "entities": [
+            "Ireland"
+          ]
+        },
+        {
+          "text": "Jerusalem",
+          "entities": [
+            "Israel"
+          ]
+        },
+        {
+          "text": "Rome",
+          "entities": [
+            "Italy"
+          ]
+        },
+        {
+          "text": "Kingston",
+          "entities": [
+            "Jamaica"
+          ]
+        },
+        {
+          "text": "Tokyo",
+          "entities": [
+            "Japan"
+          ]
+        },
+        {
+          "text": "St. Helier",
+          "entities": [
+            "Jersey"
+          ]
+        },
+        {
+          "text": "Amman",
+          "entities": [
+            "Jordan"
+          ]
+        },
+        {
+          "text": "Astana",
+          "entities": [
+            "Kazakhstan"
+          ]
+        },
+        {
+          "text": "Nairobi",
+          "entities": [
+            "Kenya"
+          ]
+        },
+        {
+          "text": "Pristina",
+          "entities": [
+            "Kosovo"
+          ]
+        },
+        {
+          "text": "Kuwait City",
+          "entities": [
+            "Kuwait"
+          ]
+        },
+        {
+          "text": "Bishkek",
+          "entities": [
+            "Kyrgyzstan"
+          ]
+        },
+        {
+          "text": "Vientiane",
+          "entities": [
+            "Laos"
+          ]
+        },
+        {
+          "text": "Riga",
+          "entities": [
+            "Latvia"
+          ]
+        },
+        {
+          "text": "Beirut",
+          "entities": [
+            "Lebanon"
+          ]
+        },
+        {
+          "text": "Maseru",
+          "entities": [
+            "Lesotho"
+          ]
+        },
+        {
+          "text": "Monrovia",
+          "entities": [
+            "Liberia"
+          ]
+        },
+        {
+          "text": "Tripoli",
+          "entities": [
+            "Libya"
+          ]
+        },
+        {
+          "text": "Vilnius",
+          "entities": [
+            "Lithuania"
+          ]
+        },
+        {
+          "text": "Luxembourg",
+          "entities": [
+            "Luxembourg"
+          ]
+        },
+        {
+          "text": "Antananarivo",
+          "entities": [
+            "Madagascar"
+          ]
+        },
+        {
+          "text": "Lilongwe",
+          "entities": [
+            "Malawi"
+          ]
+        },
+        {
+          "text": "Putrajaya",
+          "entities": [
+            "Malaysia"
+          ]
+        },
+        {
+          "text": "Malé",
+          "entities": [
+            "Maldives"
+          ]
+        },
+        {
+          "text": "Bamako",
+          "entities": [
+            "Mali"
+          ]
+        },
+        {
+          "text": "Valletta",
+          "entities": [
+            "Malta"
+          ]
+        },
+        {
+          "text": "Nouakchott",
+          "entities": [
+            "Mauritania"
+          ]
+        },
+        {
+          "text": "Port Louis",
+          "entities": [
+            "Mauritius"
+          ]
+        },
+        {
+          "text": "Mamoudzou",
+          "entities": [
+            "Mayotte"
+          ]
+        },
+        {
+          "text": "Chișinău",
+          "entities": [
+            "Moldova"
+          ]
+        },
+        {
+          "text": "Ulaanbaatar",
+          "entities": [
+            "Mongolia"
+          ]
+        },
+        {
+          "text": "Podgorica",
+          "entities": [
+            "Montenegro"
+          ]
+        },
+        {
+          "text": "Rabat",
+          "entities": [
+            "Morocco"
+          ]
+        },
+        {
+          "text": "Maputo",
+          "entities": [
+            "Mozambique"
+          ]
+        },
+        {
+          "text": "Pyinmana [Nay Pyi Taw]",
+          "entities": [
+            "Myanmar"
+          ]
+        },
+        {
+          "text": "Mexico City",
+          "entities": [
+            "Mexico"
+          ]
+        },
+        {
+          "text": "Windhoek",
+          "entities": [
+            "Namibia"
+          ]
+        },
+        {
+          "text": "Kathmandu",
+          "entities": [
+            "Nepal"
+          ]
+        },
+        {
+          "text": "The Hague",
+          "entities": [
+            "Netherlands"
+          ]
+        },
+        {
+          "text": "Nouméa",
+          "entities": [
+            "New Caledonia"
+          ]
+        },
+        {
+          "text": "Wellington",
+          "entities": [
+            "New Zealand"
+          ]
+        },
+        {
+          "text": "Managua",
+          "entities": [
+            "Nicaragua"
+          ]
+        },
+        {
+          "text": "Niamey",
+          "entities": [
+            "Niger"
+          ]
+        },
+        {
+          "text": "Abuja",
+          "entities": [
+            "Nigeria"
+          ]
+        },
+        {
+          "text": "P'yŏngyang",
+          "entities": [
+            "North Korea"
+          ]
+        },
+        {
+          "text": "Skopje",
+          "entities": [
+            "North Macedonia"
+          ]
+        },
+        {
+          "text": "Nicosia",
+          "entities": [
+            "Northern Cyprus"
+          ]
+        },
+        {
+          "text": "Oslo",
+          "entities": [
+            "Norway"
+          ]
+        },
+        {
+          "text": "Muscat",
+          "entities": [
+            "Oman"
+          ]
+        },
+        {
+          "text": "Islamabad",
+          "entities": [
+            "Pakistan"
+          ]
+        },
+        {
+          "text": "Ramallah",
+          "entities": [
+            "Palestine"
+          ]
+        },
+        {
+          "text": "Panama City",
+          "entities": [
+            "Panama"
+          ]
+        },
+        {
+          "text": "Port Moresby",
+          "entities": [
+            "Papua New Guinea"
+          ]
+        },
+        {
+          "text": "Asuncion",
+          "entities": [
+            "Paraguay"
+          ]
+        },
+        {
+          "text": "Lima",
+          "entities": [
+            "Peru"
+          ]
+        },
+        {
+          "text": "Manila",
+          "entities": [
+            "Philippines"
+          ]
+        },
+        {
+          "text": "Warsaw",
+          "entities": [
+            "Poland"
+          ]
+        },
+        {
+          "text": "Lisbon",
+          "entities": [
+            "Portugal"
+          ]
+        },
+        {
+          "text": "Bayamón [San Juan]",
+          "entities": [
+            "Puerto Rico"
+          ]
+        },
+        {
+          "text": "Doha",
+          "entities": [
+            "Qatar"
+          ]
+        },
+        {
+          "text": "Brazzaville",
+          "entities": [
+            "Congo"
+          ]
+        },
+        {
+          "text": "Bucharest",
+          "entities": [
+            "Romania"
+          ]
+        },
+        {
+          "text": "Moscow",
+          "entities": [
+            "Russia"
+          ]
+        },
+        {
+          "text": "Kigali",
+          "entities": [
+            "Rwanda"
+          ]
+        },
+        {
+          "text": "Saint-Denis",
+          "entities": [
+            "Reunion"
+          ]
+        },
+        {
+          "text": "Apia",
+          "entities": [
+            "Samoa"
+          ]
+        },
+        {
+          "text": "Riyadh",
+          "entities": [
+            "Saudi Arabia"
+          ]
+        },
+        {
+          "text": "Dakar",
+          "entities": [
+            "Senegal"
+          ]
+        },
+        {
+          "text": "Belgrade",
+          "entities": [
+            "Serbia"
+          ]
+        },
+        {
+          "text": "Freetown",
+          "entities": [
+            "Sierra Leone"
+          ]
+        },
+        {
+          "text": "Singapore",
+          "entities": [
+            "Singapore"
+          ]
+        },
+        {
+          "text": "Bratislava",
+          "entities": [
+            "Slovakia"
+          ]
+        },
+        {
+          "text": "Ljubljana",
+          "entities": [
+            "Slovenia"
+          ]
+        },
+        {
+          "text": "Honiara",
+          "entities": [
+            "Solomon Islands"
+          ]
+        },
+        {
+          "text": "Mogadishu",
+          "entities": [
+            "Somalia"
+          ]
+        },
+        {
+          "text": "Pretoria",
+          "entities": [
+            "South Africa"
+          ]
+        },
+        {
+          "text": "Seoul",
+          "entities": [
+            "South Korea"
+          ]
+        },
+        {
+          "text": "Juba",
+          "entities": [
+            "South Sudan"
+          ]
+        },
+        {
+          "text": "Madrid",
+          "entities": [
+            "Spain"
+          ]
+        },
+        {
+          "text": "Colombo [Sri Jayawardenepura Kotte]",
+          "entities": [
+            "Sri Lanka"
+          ]
+        },
+        {
+          "text": "Khartoum",
+          "entities": [
+            "Sudan"
+          ]
+        },
+        {
+          "text": "Paramaribo",
+          "entities": [
+            "Suriname"
+          ]
+        },
+        {
+          "text": "Stockholm",
+          "entities": [
+            "Sweden"
+          ]
+        },
+        {
+          "text": "Bern",
+          "entities": [
+            "Switzerland"
+          ]
+        },
+        {
+          "text": "Damascus",
+          "entities": [
+            "Syria"
+          ]
+        },
+        {
+          "text": "São Tomé",
+          "entities": [
+            "Sao Tome and Principe"
+          ]
+        },
+        {
+          "text": "Taipei",
+          "entities": [
+            "Taiwan"
+          ]
+        },
+        {
+          "text": "Dushanbe",
+          "entities": [
+            "Tajikistan"
+          ]
+        },
+        {
+          "text": "Dodoma",
+          "entities": [
+            "Tanzania"
+          ]
+        },
+        {
+          "text": "Bangkok",
+          "entities": [
+            "Thailand"
+          ]
+        },
+        {
+          "text": "Dili",
+          "entities": [
+            "East Timor"
+          ]
+        },
+        {
+          "text": "Lomé",
+          "entities": [
+            "Togo"
+          ]
+        },
+        {
+          "text": "Nuku'alofa",
+          "entities": [
+            "Tonga"
+          ]
+        },
+        {
+          "text": "Port of Spain",
+          "entities": [
+            "Trinidad and Tobago"
+          ]
+        },
+        {
+          "text": "Tunis",
+          "entities": [
+            "Tunisia"
+          ]
+        },
+        {
+          "text": "Ankara",
+          "entities": [
+            "Turkey"
+          ]
+        },
+        {
+          "text": "Ashgabat",
+          "entities": [
+            "Turkmenistan"
+          ]
+        },
+        {
+          "text": "Kampala",
+          "entities": [
+            "Uganda"
+          ]
+        },
+        {
+          "text": "Kyiv",
+          "entities": [
+            "Ukraine"
+          ]
+        },
+        {
+          "text": "Abu Dhabi",
+          "entities": [
+            "United Arab Emirates"
+          ]
+        },
+        {
+          "text": "London",
+          "entities": [
+            "United Kingdom"
+          ]
+        },
+        {
+          "text": "Washington",
+          "entities": [
+            "United States"
+          ]
+        },
+        {
+          "text": "Montevideo",
+          "entities": [
+            "Uruguay"
+          ]
+        },
+        {
+          "text": "Tashkent",
+          "entities": [
+            "Uzbekistan"
+          ]
+        },
+        {
+          "text": "Port Vila",
+          "entities": [
+            "Vanuatu"
+          ]
+        },
+        {
+          "text": "Caracas",
+          "entities": [
+            "Venezuela"
+          ]
+        },
+        {
+          "text": "Hanoi",
+          "entities": [
+            "Vietnam"
+          ]
+        },
+        {
+          "text": "Sana'a",
+          "entities": [
+            "Yemen"
+          ]
+        },
+        {
+          "text": "Lusaka",
+          "entities": [
+            "Zambia"
+          ]
+        },
+        {
+          "text": "Harare",
+          "entities": [
+            "Zimbabwe"
+          ]
+        }
+      ],
+      "citationShort": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data",
+      "citationLong": "European Commission, Joint Research Centre (JRC) (2025) – with minor processing by Our World in Data. “Population of the capital city” [dataset]. European Commission, Joint Research Centre (JRC), “Global Human Settlement Layer Dataset” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1130254.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-02",
+  "activeFilters": {}
+}

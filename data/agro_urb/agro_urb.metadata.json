@@ -1,0 +1,61 @@
+{
+  "chart": {
+    "title": "Employment in agriculture vs. urban population",
+    "subtitle": "Share of the population living in urban areas, based on each country's national definition. The share of people employed in agriculture includes working-age people with a job in farming, forestry, fishing, and related activities.",
+    "citation": "ILO Modelled Estimates, via World Bank (2026); United Nations Department of Economic and Social Affairs, Population Division (2025)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/employment-in-agri-vs-urban-pop?v=1&csvType=full&useColumnShortNames=false",
+    "selection": []
+  },
+  "columns": {
+    "Employment in agriculture (% of total employment) (modeled ILO estimate)": {
+      "titleShort": "Employment in agriculture",
+      "titleLong": "Employment in agriculture",
+      "descriptionShort": "Share of total employment working in the agriculture sector.",
+      "descriptionKey": "- Employment refers to people who worked for at least an hour during the reference period (typically a week), whether in paid employment or self-employment.\n- The agriculture sector includes crop and animal production, hunting, forestry, logging, and fishing and aquaculture activities, as defined by the [International Standard Industrial Classification of All Economic Activities (ISIC)](https://ilostat.ilo.org/methods/concepts-and-definitions/classification-economic-activities/).\n- This data comes from the Modelled Estimates series of the International Labour Organization (ILO). The series mixes two kinds of values. Where a country reported data for a year, the ILO adjusts it to common international definitions. Where it did not, the ILO fills the gap with an estimate from a statistical model, so that it can calculate regional and global figures for every year. These model estimates are highly uncertain, especially for countries with little reported data: the World Bank advises against using them to compare or rank countries, and the ILO says to use them with great care. You can read more about how the ILO produces these estimates in the [Modelled Estimates documentation](https://ilostat.ilo.org/methods/concepts-and-definitions/ilo-modelled-estimates/).\n- This data follows the standards of the 13th International Conference of Labour Statisticians (ICLS). Under this framework, employment includes work for pay or profit, including self-employment, as well as the production of goods for own use (such as subsistence farming). Changes in the definition of employment also affect who is counted as unemployed or outside the labor force. Because definitions were updated under the 19th ICLS, data using the newer definitions is not fully comparable with data based on the 13th ICLS. You can read more about the definitions in [this explainer by the ILO](https://www.ilo.org/publications/quick-guide-understanding-impact-new-statistical-standards-ilostat).",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "1991-2025",
+      "type": "Numeric",
+      "owidVariableId": 1294704,
+      "shortName": "sl_agr_empl_zs",
+      "lastUpdated": "2026-07-27",
+      "nextUpdate": "2027-01-23",
+      "citationShort": "ILO Modelled Estimates, via World Bank (2026) – processed by Our World in Data",
+      "citationLong": "ILO Modelled Estimates, via World Bank (2026) – processed by Our World in Data. “Employment in agriculture – ILO” [dataset]. ILO Modelled Estimates, via World Bank, “World Development Indicators 129” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1294704.metadata.json"
+    },
+    "Share of the population living in urban areas by national definition": {
+      "titleShort": "Share of population living in urban areas",
+      "titleLong": "Share of population living in urban areas - UN national definitions",
+      "descriptionShort": "Share of the population living in urban areas, based on each country's national definition.",
+      "descriptionKey": "- Countries classify areas as urban or rural using their own criteria, such as administrative boundaries, population size or density, economic activity, or some combination of these. As a result, similar settlements can be classified differently across countries.\n- Definitions can also change within a country over time, creating breaks in the series that reflect reclassification rather than real changes in where people live. For cross-country comparisons that avoid these issues, we also publish indicators based on the [Degree of Urbanization (DEGURBA)](https://human-settlement.emergency.copernicus.eu/degurbaDefinitions.php), a harmonized framework that classifies settlements by population density and size using consistent criteria across countries. You can find [these indicators here](https://ourworldindata.org/search?datasetProducts=Global+Human+Settlement+Layer+Dataset).",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "1950-2025",
+      "type": "Numeric",
+      "owidVariableId": 1195724,
+      "shortName": "share__area_type_urban__data_type_estimates",
+      "lastUpdated": "2026-02-17",
+      "nextUpdate": "2027-02-17",
+      "citationShort": "United Nations Department of Economic and Social Affairs, Population Division (2025) – with minor processing by Our World in Data",
+      "citationLong": "United Nations Department of Economic and Social Affairs, Population Division (2025) – with minor processing by Our World in Data. “Share of population living in urban areas – UN national definitions” [dataset]. United Nations Department of Economic and Social Affairs, Population Division, “World Urbanization Prospects 2025 – Percentage Urban and Rural by National Definition” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1195724.metadata.json"
+    },
+    "World region according to OWID": {
+      "titleShort": "World region according to OWID",
+      "titleLong": "World region according to OWID",
+      "descriptionShort": "Regions defined by Our World in Data, which are used in OWID charts and maps.",
+      "unit": "",
+      "timespan": "2023-2023",
+      "type": "Continent",
+      "owidVariableId": 900801,
+      "shortName": "owid_region",
+      "lastUpdated": "2023-01-01",
+      "citationShort": "Our World in Data",
+      "citationLong": "Our World in Data. “World region according to OWID” [dataset]. Our World in Data, “Regions” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/900801.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-02",
+  "activeFilters": {}
+}
